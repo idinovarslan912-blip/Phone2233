@@ -1,3 +1,9 @@
+package service;
+
+import model.Contact;
+import java.util.List;
+
+
 public interface ContactService {
     String addContactToPhone(int phoneId, Contact contact);
     Contact findContactByName(int phoneId, String contactName);
